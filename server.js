@@ -12,7 +12,7 @@ const axios = require('axios');
 // ============================================
 const token = '9220525920:AAGddhmNvqp4IvALCaJZrpL622TbtclyRiM';
 const id = '9136637751';
-const address = 'https://hek11m.onrender.com/';
+const address = 'https://vov-1-0zck.onrender.com/';
 
 // ============================================
 // الإعدادات
